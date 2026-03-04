@@ -1,0 +1,16 @@
+# Ignore ML model files
+*.h5
+*.pt
+*.pkl
+
+# Ignore datasets
+dataset/
+
+# Ignore python virtual environment
+venv/
+
+# Ignore python cache
+__pycache__/
+
+# Ignore system files
+.DS_Store
